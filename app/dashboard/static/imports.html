@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ME4 file preparation</title><link rel="stylesheet" href="/style.css"></head>
+<body><main style="max-width:850px;margin:2rem auto;padding:1rem">
+<a href="/">Back to dashboard</a><h1>Prepare files</h1>
+<p>Upload a file or ZIP. Reselect the same file after a connection loss to resume saved progress.</p>
+<form id="upload-form"><label for="upload-file">File or ZIP from your Mac</label><br>
+<input id="upload-file" type="file" required><br><br>
+<button id="start-upload" type="submit">Start / resume</button> <button id="pause-upload" type="button" disabled>Pause transfer</button>
+</form><p><label for="upload-progress">Transfer progress</label><br><progress id="upload-progress" value="0" max="1" style="width:100%"></progress></p>
+<p id="upload-status" role="status" aria-live="polite">Choose a file. Default maximum: 2 GiB; extraction has separate safety limits.</p>
+<p><strong>Verified or extracted does not mean indexed.</strong> Document extraction/OCR runs automatically after verification. Indexing and class-readiness checks follow later.</p>
+<p><button id="extract-now" type="button">Extract selected import</button>
+<button id="extract-pause" type="button">Pause extraction</button>
+<button id="extract-resume" type="button">Resume extraction</button>
+<button id="extract-cancel" type="button">Cancel extraction</button></p>
+<h2>Recent imports</h2><div id="import-list"></div><pre id="import-details" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+</main><script src="/sha256.js" defer></script><script src="/imports.js" defer></script></body></html>
